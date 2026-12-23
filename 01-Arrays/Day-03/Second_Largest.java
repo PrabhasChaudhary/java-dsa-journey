@@ -24,5 +24,6 @@ public class Second_Largest {
         } else {
             System.out.println("Second Largest: " + sec);
         }
+        sc.close();
     }
 }
